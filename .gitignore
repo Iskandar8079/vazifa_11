@@ -1,0 +1,6 @@
+.packages
+.dart_tool/
+build/
+.idea/
+.vscode/
+*.log
